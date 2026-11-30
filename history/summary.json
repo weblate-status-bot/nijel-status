@@ -86,7 +86,7 @@
     "timeDay": 695,
     "timeWeek": 846,
     "timeMonth": 886,
-    "timeYear": 757,
+    "timeYear": 758,
     "dailyMinutesDown": {}
   },
   {
@@ -151,16 +151,16 @@
     "url": "mail.cihar.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "down",
-    "uptime": "99.52%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "84.13%",
-    "uptimeMonth": "83.61%",
-    "uptimeYear": "98.63%",
+    "status": "up",
+    "uptime": "99.49%",
+    "uptimeDay": "44.78%",
+    "uptimeWeek": "76.25%",
+    "uptimeMonth": "81.79%",
+    "uptimeYear": "98.48%",
     "time": 124,
-    "timeDay": 99,
-    "timeWeek": 122,
-    "timeMonth": 127,
+    "timeDay": 130,
+    "timeWeek": 125,
+    "timeMonth": 128,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-11-02": 67,
@@ -179,7 +179,7 @@
       "2026-11-25": 544,
       "2026-11-26": 523,
       "2026-11-28": 532,
-      "2026-11-30": 1
+      "2026-11-30": 795
     }
   },
   {
