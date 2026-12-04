@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 579,
     "timeDay": 627,
-    "timeWeek": 540,
-    "timeMonth": 576,
+    "timeWeek": 531,
+    "timeMonth": 575,
     "timeYear": 576,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 782,
     "timeDay": 726,
-    "timeWeek": 771,
-    "timeMonth": 821,
+    "timeWeek": 755,
+    "timeMonth": 817,
     "timeYear": 776,
     "dailyMinutesDown": {}
   },
@@ -48,8 +48,8 @@
     "uptimeYear": "100.00%",
     "time": 627,
     "timeDay": 709,
-    "timeWeek": 603,
-    "timeMonth": 626,
+    "timeWeek": 606,
+    "timeMonth": 618,
     "timeYear": 625,
     "dailyMinutesDown": {}
   },
@@ -66,8 +66,8 @@
     "uptimeYear": "100.00%",
     "time": 646,
     "timeDay": 770,
-    "timeWeek": 682,
-    "timeMonth": 670,
+    "timeWeek": 690,
+    "timeMonth": 668,
     "timeYear": 639,
     "dailyMinutesDown": {}
   },
@@ -84,8 +84,8 @@
     "uptimeYear": "100.00%",
     "time": 721,
     "timeDay": 959,
-    "timeWeek": 867,
-    "timeMonth": 895,
+    "timeWeek": 864,
+    "timeMonth": 891,
     "timeYear": 760,
     "dailyMinutesDown": {}
   },
@@ -102,8 +102,8 @@
     "uptimeYear": "100.00%",
     "time": 460,
     "timeDay": 536,
-    "timeWeek": 439,
-    "timeMonth": 457,
+    "timeWeek": 436,
+    "timeMonth": 455,
     "timeYear": 457,
     "dailyMinutesDown": {}
   },
@@ -120,8 +120,8 @@
     "uptimeYear": "99.87%",
     "time": 609,
     "timeDay": 564,
-    "timeWeek": 589,
-    "timeMonth": 630,
+    "timeWeek": 605,
+    "timeMonth": 621,
     "timeYear": 626,
     "dailyMinutesDown": {
       "2026-10-21": 293,
@@ -141,8 +141,8 @@
     "uptimeYear": "100.00%",
     "time": 942,
     "timeDay": 1364,
-    "timeWeek": 1239,
-    "timeMonth": 1250,
+    "timeWeek": 1231,
+    "timeMonth": 1242,
     "timeYear": 976,
     "dailyMinutesDown": {}
   },
@@ -151,16 +151,16 @@
     "url": "mail.cihar.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.49%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "86.84%",
-    "uptimeMonth": "81.95%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "86.83%",
+    "uptimeMonth": "81.94%",
     "uptimeYear": "98.48%",
     "time": 124,
     "timeDay": 131,
     "timeWeek": 125,
-    "timeMonth": 128,
+    "timeMonth": 127,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-11-02": 67,
@@ -179,7 +179,8 @@
       "2026-11-25": 544,
       "2026-11-26": 523,
       "2026-11-28": 532,
-      "2026-11-30": 795
+      "2026-11-30": 795,
+      "2026-12-04": 1
     }
   },
   {
@@ -195,7 +196,7 @@
     "uptimeYear": "100.00%",
     "time": 124,
     "timeDay": 132,
-    "timeWeek": 120,
+    "timeWeek": 119,
     "timeMonth": 131,
     "timeYear": 124,
     "dailyMinutesDown": {}
