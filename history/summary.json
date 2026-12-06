@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 579,
-    "timeDay": 603,
+    "timeDay": 520,
     "timeWeek": 552,
-    "timeMonth": 577,
+    "timeMonth": 573,
     "timeYear": 577,
     "dailyMinutesDown": {}
   },
@@ -29,9 +29,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 782,
-    "timeDay": 728,
+    "timeDay": 670,
     "timeWeek": 745,
-    "timeMonth": 812,
+    "timeMonth": 806,
     "timeYear": 776,
     "dailyMinutesDown": {}
   },
@@ -47,10 +47,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 628,
-    "timeDay": 541,
+    "timeDay": 481,
     "timeWeek": 590,
-    "timeMonth": 615,
-    "timeYear": 625,
+    "timeMonth": 612,
+    "timeYear": 624,
     "dailyMinutesDown": {}
   },
   {
@@ -65,9 +65,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 647,
-    "timeDay": 649,
+    "timeDay": 539,
     "timeWeek": 683,
-    "timeMonth": 667,
+    "timeMonth": 662,
     "timeYear": 640,
     "dailyMinutesDown": {}
   },
@@ -83,10 +83,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 722,
-    "timeDay": 861,
+    "timeDay": 814,
     "timeWeek": 876,
-    "timeMonth": 890,
-    "timeYear": 761,
+    "timeMonth": 885,
+    "timeYear": 762,
     "dailyMinutesDown": {}
   },
   {
@@ -101,10 +101,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 460,
-    "timeDay": 453,
+    "timeDay": 401,
     "timeWeek": 448,
-    "timeMonth": 456,
-    "timeYear": 458,
+    "timeMonth": 453,
+    "timeYear": 457,
     "dailyMinutesDown": {}
   },
   {
@@ -119,9 +119,9 @@
     "uptimeMonth": "99.11%",
     "uptimeYear": "99.87%",
     "time": 609,
-    "timeDay": 892,
+    "timeDay": 1228,
     "timeWeek": 706,
-    "timeMonth": 642,
+    "timeMonth": 643,
     "timeYear": 628,
     "dailyMinutesDown": {
       "2026-10-21": 293,
@@ -135,14 +135,14 @@
     "slug": "apartmancvikov-cz",
     "status": "up",
     "uptime": "99.89%",
-    "uptimeDay": "76.53%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "96.65%",
     "uptimeMonth": "99.23%",
     "uptimeYear": "99.94%",
     "time": 942,
-    "timeDay": 865,
+    "timeDay": 1089,
     "timeWeek": 1105,
-    "timeMonth": 1207,
+    "timeMonth": 1200,
     "timeYear": 976,
     "dailyMinutesDown": {
       "2026-12-04": 338
@@ -153,16 +153,16 @@
     "url": "mail.cihar.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.48%",
-    "uptimeDay": "86.89%",
-    "uptimeWeek": "85.91%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "90.23%",
     "uptimeMonth": "82.11%",
     "uptimeYear": "98.45%",
     "time": 124,
-    "timeDay": 114,
+    "timeDay": 99,
     "timeWeek": 123,
-    "timeMonth": 126,
+    "timeMonth": 125,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-11-02": 67,
@@ -182,7 +182,8 @@
       "2026-11-26": 523,
       "2026-11-28": 532,
       "2026-11-30": 795,
-      "2026-12-04": 189
+      "2026-12-04": 189,
+      "2026-12-06": 1
     }
   },
   {
@@ -197,9 +198,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 124,
-    "timeDay": 114,
+    "timeDay": 99,
     "timeWeek": 118,
-    "timeMonth": 130,
+    "timeMonth": 129,
     "timeYear": 125,
     "dailyMinutesDown": {}
   }
