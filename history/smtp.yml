@@ -1,7 +1,7 @@
 url: mail.cihar.com
-status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-06T03:44:07.466Z
+status: up
+code: 200
+responseTime: 127
+lastUpdated: 2026-12-06T11:54:16.189Z
 startTime: 2022-02-07T15:16:55.000Z
 generator: Upptime <https://github.com/upptime/upptime>
