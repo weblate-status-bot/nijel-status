@@ -155,13 +155,13 @@
     "slug": "smtp",
     "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "98.28%",
-    "uptimeMonth": "80.80%",
-    "uptimeYear": "98.34%",
+    "uptimeDay": "91.47%",
+    "uptimeWeek": "98.23%",
+    "uptimeMonth": "80.52%",
+    "uptimeYear": "98.31%",
     "time": 124,
     "timeDay": 96,
-    "timeWeek": 114,
+    "timeWeek": 112,
     "timeMonth": 121,
     "timeYear": 124,
     "dailyMinutesDown": {
@@ -185,7 +185,7 @@
       "2026-12-04": 189,
       "2026-12-06": 521,
       "2026-12-10": 56,
-      "2026-12-13": 1
+      "2026-12-13": 123
     }
   },
   {
