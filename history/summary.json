@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 579,
-    "timeDay": 528,
-    "timeWeek": 606,
-    "timeMonth": 580,
-    "timeYear": 578,
+    "timeDay": 619,
+    "timeWeek": 601,
+    "timeMonth": 581,
+    "timeYear": 579,
     "dailyMinutesDown": {}
   },
   {
@@ -28,11 +28,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 781,
-    "timeDay": 713,
-    "timeWeek": 780,
-    "timeMonth": 796,
-    "timeYear": 776,
+    "time": 782,
+    "timeDay": 813,
+    "timeWeek": 772,
+    "timeMonth": 798,
+    "timeYear": 777,
     "dailyMinutesDown": {}
   },
   {
@@ -46,11 +46,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 626,
-    "timeDay": 517,
-    "timeWeek": 571,
-    "timeMonth": 602,
-    "timeYear": 623,
+    "time": 627,
+    "timeDay": 613,
+    "timeWeek": 570,
+    "timeMonth": 604,
+    "timeYear": 624,
     "dailyMinutesDown": {}
   },
   {
@@ -65,10 +65,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 645,
-    "timeDay": 572,
-    "timeWeek": 657,
-    "timeMonth": 668,
-    "timeYear": 641,
+    "timeDay": 629,
+    "timeWeek": 652,
+    "timeMonth": 669,
+    "timeYear": 642,
     "dailyMinutesDown": {}
   },
   {
@@ -82,11 +82,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 725,
-    "timeDay": 786,
-    "timeWeek": 882,
-    "timeMonth": 882,
-    "timeYear": 767,
+    "time": 726,
+    "timeDay": 938,
+    "timeWeek": 878,
+    "timeMonth": 883,
+    "timeYear": 769,
     "dailyMinutesDown": {}
   },
   {
@@ -100,10 +100,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 459,
-    "timeDay": 405,
-    "timeWeek": 458,
-    "timeMonth": 455,
+    "time": 460,
+    "timeDay": 463,
+    "timeWeek": 450,
+    "timeMonth": 454,
     "timeYear": 458,
     "dailyMinutesDown": {}
   },
@@ -119,10 +119,10 @@
     "uptimeMonth": "99.11%",
     "uptimeYear": "99.87%",
     "time": 605,
-    "timeDay": 397,
-    "timeWeek": 491,
-    "timeMonth": 632,
-    "timeYear": 627,
+    "timeDay": 502,
+    "timeWeek": 472,
+    "timeMonth": 631,
+    "timeYear": 626,
     "dailyMinutesDown": {
       "2026-10-21": 293,
       "2026-11-19": 389
@@ -139,11 +139,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "99.23%",
     "uptimeYear": "99.94%",
-    "time": 938,
-    "timeDay": 1116,
-    "timeWeek": 1260,
-    "timeMonth": 1219,
-    "timeYear": 986,
+    "time": 940,
+    "timeDay": 1323,
+    "timeWeek": 1261,
+    "timeMonth": 1221,
+    "timeYear": 988,
     "dailyMinutesDown": {
       "2026-12-04": 338
     }
@@ -153,16 +153,16 @@
     "url": "mail.cihar.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.46%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "94.28%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "98.28%",
     "uptimeMonth": "80.80%",
     "uptimeYear": "98.34%",
     "time": 124,
     "timeDay": 96,
     "timeWeek": 114,
-    "timeMonth": 122,
+    "timeMonth": 121,
     "timeYear": 124,
     "dailyMinutesDown": {
       "2026-11-02": 67,
@@ -184,7 +184,8 @@
       "2026-11-30": 795,
       "2026-12-04": 189,
       "2026-12-06": 521,
-      "2026-12-10": 56
+      "2026-12-10": 56,
+      "2026-12-13": 1
     }
   },
   {
@@ -199,9 +200,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 124,
-    "timeDay": 96,
+    "timeDay": 132,
     "timeWeek": 120,
-    "timeMonth": 126,
+    "timeMonth": 127,
     "timeYear": 125,
     "dailyMinutesDown": {}
   }
