@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 580,
     "timeDay": 478,
-    "timeWeek": 636,
+    "timeWeek": 623,
     "timeMonth": 599,
     "timeYear": 581,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 782,
     "timeDay": 614,
-    "timeWeek": 821,
+    "timeWeek": 800,
     "timeMonth": 797,
     "timeYear": 777,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 628,
     "timeDay": 549,
-    "timeWeek": 674,
+    "timeWeek": 665,
     "timeMonth": 617,
     "timeYear": 625,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 646,
     "timeDay": 548,
-    "timeWeek": 708,
+    "timeWeek": 690,
     "timeMonth": 683,
     "timeYear": 642,
     "dailyMinutesDown": {}
@@ -84,7 +84,7 @@
     "uptimeYear": "100.00%",
     "time": 732,
     "timeDay": 731,
-    "timeWeek": 941,
+    "timeWeek": 928,
     "timeMonth": 902,
     "timeYear": 779,
     "dailyMinutesDown": {}
@@ -102,7 +102,7 @@
     "uptimeYear": "100.00%",
     "time": 460,
     "timeDay": 390,
-    "timeWeek": 496,
+    "timeWeek": 488,
     "timeMonth": 465,
     "timeYear": 460,
     "dailyMinutesDown": {}
@@ -120,7 +120,7 @@
     "uptimeYear": "99.87%",
     "time": 604,
     "timeDay": 805,
-    "timeWeek": 616,
+    "timeWeek": 629,
     "timeMonth": 625,
     "timeYear": 624,
     "dailyMinutesDown": {
@@ -141,7 +141,7 @@
     "uptimeYear": "99.94%",
     "time": 950,
     "timeDay": 1005,
-    "timeWeek": 1319,
+    "timeWeek": 1290,
     "timeMonth": 1243,
     "timeYear": 1002,
     "dailyMinutesDown": {
@@ -153,15 +153,15 @@
     "url": "mail.cihar.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.37%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.37%",
-    "uptimeMonth": "87.05%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "90.36%",
+    "uptimeMonth": "87.04%",
     "uptimeYear": "97.86%",
     "time": 124,
     "timeDay": 99,
-    "timeWeek": 125,
+    "timeWeek": 123,
     "timeMonth": 124,
     "timeYear": 125,
     "dailyMinutesDown": {
@@ -190,7 +190,8 @@
       "2026-12-15": 323,
       "2026-12-18": 753,
       "2026-12-20": 141,
-      "2026-12-21": 77
+      "2026-12-21": 77,
+      "2026-12-23": 1
     }
   },
   {
