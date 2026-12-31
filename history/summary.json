@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 580,
     "timeDay": 516,
-    "timeWeek": 603,
-    "timeMonth": 611,
+    "timeWeek": 579,
+    "timeMonth": 605,
     "timeYear": 581,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 781,
     "timeDay": 631,
-    "timeWeek": 727,
-    "timeMonth": 777,
+    "timeWeek": 697,
+    "timeMonth": 773,
     "timeYear": 776,
     "dailyMinutesDown": {}
   },
@@ -48,8 +48,8 @@
     "uptimeYear": "100.00%",
     "time": 629,
     "timeDay": 508,
-    "timeWeek": 668,
-    "timeMonth": 631,
+    "timeWeek": 657,
+    "timeMonth": 625,
     "timeYear": 624,
     "dailyMinutesDown": {}
   },
@@ -66,9 +66,9 @@
     "uptimeYear": "100.00%",
     "time": 645,
     "timeDay": 615,
-    "timeWeek": 698,
-    "timeMonth": 692,
-    "timeYear": 643,
+    "timeWeek": 666,
+    "timeMonth": 688,
+    "timeYear": 644,
     "dailyMinutesDown": {}
   },
   {
@@ -84,9 +84,9 @@
     "uptimeYear": "100.00%",
     "time": 737,
     "timeDay": 784,
-    "timeWeek": 892,
-    "timeMonth": 913,
-    "timeYear": 784,
+    "timeWeek": 862,
+    "timeMonth": 906,
+    "timeYear": 785,
     "dailyMinutesDown": {}
   },
   {
@@ -102,8 +102,8 @@
     "uptimeYear": "100.00%",
     "time": 460,
     "timeDay": 384,
-    "timeWeek": 470,
-    "timeMonth": 473,
+    "timeWeek": 450,
+    "timeMonth": 470,
     "timeYear": 460,
     "dailyMinutesDown": {}
   },
@@ -120,8 +120,8 @@
     "uptimeYear": "99.87%",
     "time": 606,
     "timeDay": 505,
-    "timeWeek": 604,
-    "timeMonth": 609,
+    "timeWeek": 605,
+    "timeMonth": 602,
     "timeYear": 621,
     "dailyMinutesDown": {
       "2026-10-21": 293,
@@ -141,9 +141,9 @@
     "uptimeYear": "99.94%",
     "time": 956,
     "timeDay": 1106,
-    "timeWeek": 1272,
-    "timeMonth": 1249,
-    "timeYear": 1011,
+    "timeWeek": 1224,
+    "timeMonth": 1242,
+    "timeYear": 1012,
     "dailyMinutesDown": {
       "2026-12-04": 338
     }
@@ -153,16 +153,16 @@
     "url": "mail.cihar.com",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "smtp",
-    "status": "up",
+    "status": "down",
     "uptime": "99.30%",
-    "uptimeDay": "68.02%",
-    "uptimeWeek": "83.36%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "86.04%",
     "uptimeMonth": "86.87%",
     "uptimeYear": "97.54%",
     "time": 124,
-    "timeDay": 128,
-    "timeWeek": 126,
-    "timeMonth": 126,
+    "timeDay": 98,
+    "timeWeek": 124,
+    "timeMonth": 125,
     "timeYear": 125,
     "dailyMinutesDown": {
       "2026-11-02": 67,
@@ -194,7 +194,8 @@
       "2026-12-23": 271,
       "2026-12-25": 313,
       "2026-12-26": 633,
-      "2026-12-29": 461
+      "2026-12-29": 461,
+      "2026-12-31": 1
     }
   },
   {
@@ -210,8 +211,8 @@
     "uptimeYear": "100.00%",
     "time": 124,
     "timeDay": 97,
-    "timeWeek": 121,
-    "timeMonth": 128,
+    "timeWeek": 115,
+    "timeMonth": 127,
     "timeYear": 125,
     "dailyMinutesDown": {}
   }
